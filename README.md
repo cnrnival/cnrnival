@@ -6,7 +6,7 @@
 
 ## 📚 **Formação & Certificações**
 
-🎓 **Estudando:** Tecnólogo em Análise e Desenvolvimento de Sistemas  
+🎓 **Formado:** Tecnólogo em Análise e Desenvolvimento de Sistemas  
 📜 **Formado:** Técnico em Desenvolvimento de Sistemas  
 📋 **Certificado:** Fundamentos Básicos de Scrum  
 
